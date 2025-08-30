@@ -1,0 +1,1 @@
+Placez ici vos certificats TLS (ou utilisez certbot). Exemple d’activation Let's Encrypt dans un bloc `server` 443.
